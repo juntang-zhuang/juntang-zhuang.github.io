@@ -80,6 +80,23 @@
             font-style: italic;
         }
 
+        .release-org {
+            font-weight: bold;
+            font-size: 18px;
+            margin-top: 16px;
+            margin-bottom: 6px;
+            color: #2c3e50;
+        }
+
+        .release-list {
+            padding-left: 22px;
+            margin-bottom: 10px;
+        }
+
+        .release-list li {
+            margin-bottom: 4px;
+        }
+
         .lang-toggle-wrapper {
             text-align: center;
             margin-top: 15px;
@@ -147,74 +164,52 @@
     <div class='container'>
         <div class='row vspace-top'>
             <div class='col offset-sm-1'>
-                <p data-i18n="bio">
-                    I'm a Research Scientist at Meta TBD Lab, focusing on post-training, where I contributed to the releases of Muse Wonder / Wonder Full and Muse Spark Open.<br>Previously, I led the pretraining team at <a href="https://x.ai/">xAI</a>, working on large-scale training infrastructure and core recipes. I was the pretraining lead for Grok-chat/code and Grok-Voice (on X and Tesla), and the RL lead for Grok4.3-code.<br>Before joining xAI, I worked as a Research Scientist at <a href="https://openai.com/">OpenAI</a>. I'm a core contributor to GPT-4o, the inventor of the GPT-4 Turbo 128k long-context algorithm, a primary contributor to DALL&middot;E 3, and the first contributor to OpenAI Embedding.<br>Across these roles, I've stayed hands-on across the full model training stack—from infrastructure and pretraining to post-training and RL.
+                <p data-i18n="bio_1">
+                    I am a hands-on technical leader and full-stack frontier AI builder—working directly across core algorithms, model architecture and infra co-design, ultra-scale pretraining, post-training, and large-scale RL. I am currently a Research Scientist at Meta TBD Lab.
+                </p>
+                <p data-i18n="bio_2">
+                    Previously, I led the pretraining team at <a href="https://x.ai/">xAI</a>, driving core recipes and shipping foundation models across chat, code, multimodal, and voice (Grok 2–4.6, Grok-Voice), and also served as RL lead for Grok 4.3-code.
+                </p>
+                <p data-i18n="bio_3">
+                    Before xAI, I was a Research Scientist at <a href="https://openai.com/">OpenAI</a>, where I invented GPT-4 Turbo's 128k long-context algorithm and served as a key contributor to GPT-4o, DALL&middot;E 3, and OpenAI's first Embedding model.
                 </p>
 
 
                 <div class='vspace-top'>
                     <h1 data-i18n="projects">Model Releases</h1>
                 </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_muse_wonder">Muse Wonder / Wonder Full: Post-training contributor.</span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_muse_spark_open">Muse Spark Open: Post-training contributor.</span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok45">Grok4.5/4.6: Core recipe and infra (developed as pretraining lead).</span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok43code">Grok4.3-code: Pretraining and RL lead. Core recipe.</span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok43chat">Grok4.3-chat: Pretraining lead. Core recipe.</span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok42">Grok4.2: Pretraining lead. Core recipe.</span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_prod">Grok-Voice (X and Tesla): Pretraining lead. Core recipe.</span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok41">Grok4.1: <a
-                        href="https://x.com/archanfel_anoth/status/1954928776095384059">Multimodal pretraining
-                        lead. Core recipe.</a></span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok4fast">Grok4-fast: <a
-                        href="https://x.ai/news/grok-4-fast/">Pretraining
-                        lead. Core recipe.</a></span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok4">Grok4: Core pretraining recipe.</span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok4mini">Grok4-mini: Pretraining
-                    lead. Core recipe.</span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok3mini">Grok3-mini-chat & Grok3-mini-reasoning: <a
-                        href="https://x.ai/news/grok-3">Pretraining
-                        lead. Post-training and RL core recipe.</a></span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok3">Grok3: <a href="https://x.ai/news/grok-3">Core pretraining
-                        recipe.</a></span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok2mini">Grok2-mini: <a href="https://x.ai/blog/grok-2">Pretraining
-                        lead. Core recipe.</a></span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_grok2">Grok2: <a href="https://x.ai/blog/grok-2">Core pretraining
-                        recipe.</a></span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_gpt4o">GPT-4o: <a
-                        href="https://openai.com/gpt-4o-contributions/">Core
-                        contributor.</a></span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_gpt4turbo">GPT-4 Turbo: <a
-                        href="https://openai.com/blog/new-models-and-developer-products-announced-at-devday">Core
-                        contributor,
-                        inventor of OpenAI's first long-context algorithm.</a></span>
-                </div>
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_dalle3">DALL&middot;E 3: <a
-                        href="https://openai.com/dall-e-3">Primary
-                        contributor.</a></span>
-                </div>
 
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_embedding">OpenAI Embedding model: <a
-                        href="https://openai.com/blog/new-embedding-models-and-api-updates">First contributor.</a></span></div>
+                <div class="release-org">Meta TBD Lab</div>
+                <ul class="release-list">
+                    <li data-i18n="proj_muse_wonder"><b>Muse Wonder / Wonder Full</b>: Post-training contributor.</li>
+                    <li data-i18n="proj_muse_spark_open"><b>Muse Spark Open</b>: Post-training contributor.</li>
+                </ul>
 
-                <div> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span data-i18n="proj_gpt4">GPT-4: <a
-                        href="https://arxiv.org/abs/2303.08774">Co-author.</a></span>
-                </div>
+                <div class="release-org">xAI</div>
+                <ul class="release-list">
+                    <li data-i18n="proj_grok45"><b>Grok 4.5 / 4.6</b>: Core recipe and infra (developed as pretraining lead).</li>
+                    <li data-i18n="proj_grok43code"><b>Grok 4.3-code</b>: Pretraining and RL lead. Core recipe.</li>
+                    <li data-i18n="proj_grok43chat"><b>Grok 4.3-chat</b>: Pretraining lead. Core recipe.</li>
+                    <li data-i18n="proj_grok42"><b>Grok 4.2</b>: Pretraining lead. Core recipe.</li>
+                    <li data-i18n="proj_prod"><b>Grok-Voice (X &amp; Tesla)</b>: Pretraining lead. Core recipe.</li>
+                    <li data-i18n="proj_grok41"><b>Grok 4.1</b>: <a href="https://x.com/archanfel_anoth/status/1954928776095384059">Multimodal pretraining lead. Core recipe.</a></li>
+                    <li data-i18n="proj_grok4fast"><b>Grok 4-fast</b>: <a href="https://x.ai/news/grok-4-fast/">Pretraining lead. Core recipe.</a></li>
+                    <li data-i18n="proj_grok4"><b>Grok 4</b>: Core pretraining recipe.</li>
+                    <li data-i18n="proj_grok4mini"><b>Grok 4-mini</b>: Pretraining lead. Core recipe.</li>
+                    <li data-i18n="proj_grok3mini"><b>Grok 3-mini-chat &amp; Grok 3-mini-reasoning</b>: <a href="https://x.ai/news/grok-3">Pretraining lead. Post-training and RL core recipe.</a></li>
+                    <li data-i18n="proj_grok3"><b>Grok 3</b>: <a href="https://x.ai/news/grok-3">Core pretraining recipe.</a></li>
+                    <li data-i18n="proj_grok2mini"><b>Grok 2-mini</b>: <a href="https://x.ai/blog/grok-2">Pretraining lead. Core recipe.</a></li>
+                    <li data-i18n="proj_grok2"><b>Grok 2</b>: <a href="https://x.ai/blog/grok-2">Core pretraining recipe.</a></li>
+                </ul>
+
+                <div class="release-org">OpenAI</div>
+                <ul class="release-list">
+                    <li data-i18n="proj_gpt4o"><b>GPT-4o</b>: <a href="https://openai.com/gpt-4o-contributions/">Core contributor.</a></li>
+                    <li data-i18n="proj_gpt4turbo"><b>GPT-4 Turbo</b>: <a href="https://openai.com/blog/new-models-and-developer-products-announced-at-devday">Core contributor, inventor of OpenAI's first long-context algorithm.</a></li>
+                    <li data-i18n="proj_dalle3"><b>DALL&middot;E 3</b>: <a href="https://openai.com/dall-e-3">Primary contributor.</a></li>
+                    <li data-i18n="proj_embedding"><b>OpenAI Embedding model</b>: <a href="https://openai.com/blog/new-embedding-models-and-api-updates">First contributor.</a></li>
+                    <li data-i18n="proj_gpt4"><b>GPT-4</b>: <a href="https://arxiv.org/abs/2303.08774">Co-author.</a></li>
+                </ul>
 
                 <div class='vspace-top'>
                     <h1 data-i18n="packages">Sample Packages</h1>
@@ -690,92 +685,100 @@
 var currentLang = 'en';
 
 var translations = {
-    bio: {
-        en: 'I\'m a Research Scientist at Meta TBD Lab, focusing on post-training, where I contributed to the releases of Muse Wonder / Wonder Full and Muse Spark Open.<br>Previously, I led the pretraining team at <a href="https://x.ai/">xAI</a>, working on large-scale training infrastructure and core recipes. I was the pretraining lead for Grok-chat/code and Grok-Voice (on X and Tesla), and the RL lead for Grok4.3-code.<br>Before joining xAI, I worked as a Research Scientist at <a href="https://openai.com/">OpenAI</a>. I\'m a core contributor to GPT-4o, the inventor of the GPT-4 Turbo 128k long-context algorithm, a primary contributor to DALL&middot;E 3, and the first contributor to OpenAI Embedding.<br>Across these roles, I\'ve stayed hands-on across the full model training stack—from infrastructure and pretraining to post-training and RL.',
-        zh: '我目前在 Meta TBD Lab 担任研究科学家，专注于 post-training，参与了 Muse Wonder / Wonder Full、Muse Spark Open 等模型的发布。<br>此前我在 <a href="https://x.ai/">xAI</a> 带领预训练团队，负责大规模训练基础设施和核心训练方案；曾担任 Grok-chat/code 及 X 和 Tesla 上 Grok-Voice 的预训练负责人，以及 Grok4.3-code 的 RL 负责人。<br>加入 xAI 之前，我在 <a href="https://openai.com/">OpenAI</a> 担任研究科学家，是 GPT-4o 的核心贡献者，提出了 GPT-4 Turbo 128k 长上下文算法，并且是 DALL&middot;E 3 的主要贡献者和 OpenAI Embedding 的首位贡献者。<br>从训练基础设施、预训练到后训练与 RL，我一直坚持在一线做全栈模型训练。'
+    bio_1: {
+        en: 'I am a hands-on technical leader and full-stack frontier AI builder—working directly across core algorithms, model architecture and infra co-design, ultra-scale pretraining, post-training, and large-scale RL. I am currently a Research Scientist at Meta TBD Lab.',
+        zh: '我是一名坚持一线实战的技术负责人与全栈前沿 AI 研发者，深度参与核心算法、模型架构与基础设施协同设计、超大规模预训练、后训练以及大规模强化学习（RL）。目前在 Meta TBD Lab 担任研究科学家。'
+    },
+    bio_2: {
+        en: 'Previously, I led the pretraining team at <a href="https://x.ai/">xAI</a>, driving core recipes and shipping foundation models across chat, code, multimodal, and voice (Grok 2–4.6, Grok-Voice), and also served as RL lead for Grok 4.3-code.',
+        zh: '此前我在 <a href="https://x.ai/">xAI</a> 带领预训练团队，主导核心训练方案，并交付了覆盖对话、代码、多模态与语音的系列基座模型（Grok 2–4.6、Grok-Voice），同时担任 Grok 4.3-code 的 RL 负责人。'
+    },
+    bio_3: {
+        en: 'Before xAI, I was a Research Scientist at <a href="https://openai.com/">OpenAI</a>, where I invented GPT-4 Turbo\'s 128k long-context algorithm and served as a key contributor to GPT-4o, DALL&middot;E 3, and OpenAI\'s first Embedding model.',
+        zh: '加入 xAI 之前，我在 <a href="https://openai.com/">OpenAI</a> 担任研究科学家，发明了 GPT-4 Turbo 的 128k 长上下文算法，并作为核心贡献者参与了 GPT-4o、DALL&middot;E 3 及 OpenAI 首个 Embedding 模型的研发。'
     },
     projects: { en: 'Model Releases', zh: '模型发布' },
     packages: { en: 'Sample Packages', zh: '代表性开源项目' },
     publications: { en: 'Publications', zh: '论文发表' },
     proj_muse_wonder: {
-        en: 'Muse Wonder / Wonder Full: Post-training contributor.',
-        zh: 'Muse Wonder / Wonder Full：后训练贡献者。'
+        en: '<b>Muse Wonder / Wonder Full</b>: Post-training contributor.',
+        zh: '<b>Muse Wonder / Wonder Full</b>：后训练贡献者。'
     },
     proj_muse_spark_open: {
-        en: 'Muse Spark Open: Post-training contributor.',
-        zh: 'Muse Spark Open：后训练贡献者。'
-    },
-    proj_prod: {
-        en: 'Grok-Voice (X and Tesla): Pretraining lead. Core recipe.',
-        zh: 'Grok-Voice（X 和 Tesla）：预训练负责人；核心训练方案。'
+        en: '<b>Muse Spark Open</b>: Post-training contributor.',
+        zh: '<b>Muse Spark Open</b>：后训练贡献者。'
     },
     proj_grok45: {
-        en: 'Grok4.5/4.6: Core recipe and infra (developed as pretraining lead).',
-        zh: 'Grok4.5/4.6：核心训练方案与基础设施（担任预训练负责人期间开发）。'
+        en: '<b>Grok 4.5 / 4.6</b>: Core recipe and infra (developed as pretraining lead).',
+        zh: '<b>Grok 4.5 / 4.6</b>：核心训练方案与基础设施（担任预训练负责人期间开发）。'
     },
     proj_grok43code: {
-        en: 'Grok4.3-code: Pretraining and RL lead. Core recipe.',
-        zh: 'Grok4.3-code：预训练与 RL 负责人；核心训练方案。'
+        en: '<b>Grok 4.3-code</b>: Pretraining and RL lead. Core recipe.',
+        zh: '<b>Grok 4.3-code</b>：预训练与 RL 负责人；核心训练方案。'
     },
     proj_grok43chat: {
-        en: 'Grok4.3-chat: Pretraining lead. Core recipe.',
-        zh: 'Grok4.3-chat：预训练负责人；核心训练方案。'
+        en: '<b>Grok 4.3-chat</b>: Pretraining lead. Core recipe.',
+        zh: '<b>Grok 4.3-chat</b>：预训练负责人；核心训练方案。'
     },
     proj_grok42: {
-        en: 'Grok4.2: Pretraining lead. Core recipe.',
-        zh: 'Grok4.2：预训练负责人；核心训练方案。'
+        en: '<b>Grok 4.2</b>: Pretraining lead. Core recipe.',
+        zh: '<b>Grok 4.2</b>：预训练负责人；核心训练方案。'
+    },
+    proj_prod: {
+        en: '<b>Grok-Voice (X &amp; Tesla)</b>: Pretraining lead. Core recipe.',
+        zh: '<b>Grok-Voice（X &amp; Tesla）</b>：预训练负责人；核心训练方案。'
     },
     proj_grok41: {
-        en: 'Grok4.1: <a href="https://x.com/archanfel_anoth/status/1954928776095384059">Multimodal pretraining lead. Core recipe.</a>',
-        zh: 'Grok4.1：<a href="https://x.com/archanfel_anoth/status/1954928776095384059">多模态预训练负责人；核心训练方案。</a>'
+        en: '<b>Grok 4.1</b>: <a href="https://x.com/archanfel_anoth/status/1954928776095384059">Multimodal pretraining lead. Core recipe.</a>',
+        zh: '<b>Grok 4.1</b>：<a href="https://x.com/archanfel_anoth/status/1954928776095384059">多模态预训练负责人；核心训练方案。</a>'
     },
     proj_grok4fast: {
-        en: 'Grok4-fast: <a href="https://x.ai/news/grok-4-fast/">Pretraining lead. Core recipe.</a>',
-        zh: 'Grok4-fast：<a href="https://x.ai/news/grok-4-fast/">预训练负责人；核心训练方案。</a>'
+        en: '<b>Grok 4-fast</b>: <a href="https://x.ai/news/grok-4-fast/">Pretraining lead. Core recipe.</a>',
+        zh: '<b>Grok 4-fast</b>：<a href="https://x.ai/news/grok-4-fast/">预训练负责人；核心训练方案。</a>'
     },
     proj_grok4: {
-        en: 'Grok4: Core pretraining recipe.',
-        zh: 'Grok4：核心预训练贡献者。'
+        en: '<b>Grok 4</b>: Core pretraining recipe.',
+        zh: '<b>Grok 4</b>：核心预训练贡献者。'
     },
     proj_grok4mini: {
-        en: 'Grok4-mini: Pretraining lead. Core recipe.',
-        zh: 'Grok4-mini：预训练负责人；核心训练方案。'
+        en: '<b>Grok 4-mini</b>: Pretraining lead. Core recipe.',
+        zh: '<b>Grok 4-mini</b>：预训练负责人；核心训练方案。'
     },
     proj_grok3mini: {
-        en: 'Grok3-mini-chat & Grok3-mini-reasoning: <a href="https://x.ai/news/grok-3">Pretraining lead. Post-training and RL core recipe.</a>',
-        zh: 'Grok3-mini-chat & Grok3-mini-reasoning：<a href="https://x.ai/news/grok-3">预训练负责人，后训练及 RL 核心训练方案。</a>'
+        en: '<b>Grok 3-mini-chat &amp; Grok 3-mini-reasoning</b>: <a href="https://x.ai/news/grok-3">Pretraining lead. Post-training and RL core recipe.</a>',
+        zh: '<b>Grok 3-mini-chat &amp; Grok 3-mini-reasoning</b>：<a href="https://x.ai/news/grok-3">预训练负责人，后训练及 RL 核心训练方案。</a>'
     },
     proj_grok3: {
-        en: 'Grok3: <a href="https://x.ai/news/grok-3">Core pretraining recipe.</a>',
-        zh: 'Grok3：<a href="https://x.ai/news/grok-3">核心预训练贡献者。</a>'
+        en: '<b>Grok 3</b>: <a href="https://x.ai/news/grok-3">Core pretraining recipe.</a>',
+        zh: '<b>Grok 3</b>：<a href="https://x.ai/news/grok-3">核心预训练贡献者。</a>'
     },
     proj_grok2mini: {
-        en: 'Grok2-mini: <a href="https://x.ai/blog/grok-2">Pretraining lead. Core recipe.</a>',
-        zh: 'Grok2-mini：<a href="https://x.ai/blog/grok-2">预训练负责人；核心训练方案。</a>'
+        en: '<b>Grok 2-mini</b>: <a href="https://x.ai/blog/grok-2">Pretraining lead. Core recipe.</a>',
+        zh: '<b>Grok 2-mini</b>：<a href="https://x.ai/blog/grok-2">预训练负责人；核心训练方案。</a>'
     },
     proj_grok2: {
-        en: 'Grok2: <a href="https://x.ai/blog/grok-2">Core pretraining recipe.</a>',
-        zh: 'Grok2：<a href="https://x.ai/blog/grok-2">核心预训练贡献者。</a>'
+        en: '<b>Grok 2</b>: <a href="https://x.ai/blog/grok-2">Core pretraining recipe.</a>',
+        zh: '<b>Grok 2</b>：<a href="https://x.ai/blog/grok-2">核心预训练贡献者。</a>'
     },
     proj_gpt4o: {
-        en: 'GPT-4o: <a href="https://openai.com/gpt-4o-contributions/">Core contributor.</a>',
-        zh: 'GPT-4o：<a href="https://openai.com/gpt-4o-contributions/">核心贡献者。</a>'
+        en: '<b>GPT-4o</b>: <a href="https://openai.com/gpt-4o-contributions/">Core contributor.</a>',
+        zh: '<b>GPT-4o</b>：<a href="https://openai.com/gpt-4o-contributions/">核心贡献者。</a>'
     },
     proj_gpt4turbo: {
-        en: 'GPT-4 Turbo: <a href="https://openai.com/blog/new-models-and-developer-products-announced-at-devday">Core contributor, inventor of OpenAI\'s first long-context algorithm.</a>',
-        zh: 'GPT-4 Turbo：<a href="https://openai.com/blog/new-models-and-developer-products-announced-at-devday">核心贡献者，发明了 OpenAI 首个长上下文算法。</a>'
+        en: '<b>GPT-4 Turbo</b>: <a href="https://openai.com/blog/new-models-and-developer-products-announced-at-devday">Core contributor, inventor of OpenAI\'s first long-context algorithm.</a>',
+        zh: '<b>GPT-4 Turbo</b>：<a href="https://openai.com/blog/new-models-and-developer-products-announced-at-devday">核心贡献者，发明了 OpenAI 首个长上下文算法。</a>'
     },
     proj_dalle3: {
-        en: 'DALL&middot;E 3: <a href="https://openai.com/dall-e-3">Primary contributor.</a>',
-        zh: 'DALL&middot;E 3：<a href="https://openai.com/dall-e-3">主要贡献者。</a>'
+        en: '<b>DALL&middot;E 3</b>: <a href="https://openai.com/dall-e-3">Primary contributor.</a>',
+        zh: '<b>DALL&middot;E 3</b>：<a href="https://openai.com/dall-e-3">主要贡献者。</a>'
     },
     proj_embedding: {
-        en: 'OpenAI Embedding model: <a href="https://openai.com/blog/new-embedding-models-and-api-updates">First contributor.</a>',
-        zh: 'OpenAI Embedding 模型：<a href="https://openai.com/blog/new-embedding-models-and-api-updates">首位贡献者。</a>'
+        en: '<b>OpenAI Embedding model</b>: <a href="https://openai.com/blog/new-embedding-models-and-api-updates">First contributor.</a>',
+        zh: '<b>OpenAI Embedding 模型</b>：<a href="https://openai.com/blog/new-embedding-models-and-api-updates">首位贡献者。</a>'
     },
     proj_gpt4: {
-        en: 'GPT-4: <a href="https://arxiv.org/abs/2303.08774">Co-author.</a>',
-        zh: 'GPT-4：<a href="https://arxiv.org/abs/2303.08774">共同作者。</a>'
+        en: '<b>GPT-4</b>: <a href="https://arxiv.org/abs/2303.08774">Co-author.</a>',
+        zh: '<b>GPT-4</b>：<a href="https://arxiv.org/abs/2303.08774">共同作者。</a>'
     },
     pkg1: {
         en: '1. AdaBelief optimizer implemented in <a href="https://github.com/juntang-zhuang/Adabelief-Optimizer">[PyTorch]</a>, <a href="https://www.tensorflow.org/addons/api_docs/python/tfa/optimizers/AdaBelief">[Tensorflow-Addons]</a>, <a href="https://flax.readthedocs.io/en/latest/_autosummary/flax.optim.AdaBelief.html">[Google Flax]</a>, <a href="https://optax.readthedocs.io/en/latest/api.html#optax.adabelief">[Deepmind Optax]</a>.',
